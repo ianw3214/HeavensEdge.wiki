@@ -40,8 +40,8 @@ Example:
 The format is as follows:
 
 ```
-width
-height
+tile width
+tile height
 map width (in tiles)
 map height (in tiles)
 player start x (in tile coords)
